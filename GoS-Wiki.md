@@ -1,0 +1,155 @@
+## Proyecto II GoS
+
+
+
+#### Historias de Usuario
+
+1. Yo como jugador quiero que el juego sea Side Scroller. (US#1)
+2. Yo como jugador quiero moverme hacia todas direcciones. (US#2)
+3. Yo como jugador quiero que el grifo escupa fuego para atacar a los enemigos. (US#3)
+4. Yo como jugador quiero que los dragones lancen fuego hacia la izquierda. (US#4)
+5. Yo como jugador quiero que los dragones tengan diferentes características. (US#5)
+6. Yo como jugador quiero que los enemigos aparezcan por oleadas. (US#6)
+7. Yo como jugador quiero que cuando derribe a un dragón, la oleada cambie de alineación y que se muestre gráficamente. (US#7)
+8. Yo como jugador quiero que conforme el nivel avanza, se incluyan más dragones por oleada. (US#8)
+9. Yo como jugador quiero que al darle click a un dragón pueda ver sus características. (US#9)
+10. Yo como jugador quiero que si más de 3 dragones logran esquivar al caballero, finalice la partida.  (US#10)
+11. Yo como jugador quiero tener un log de eventos para visualizar todo lo que está ocurriendo. (US#11)
+12. Yo como jugador quiero utilizar un control para manejar al caballero. (US#12)
+
+------
+
+#### Features
+
+1. Juego Side Scroller. (US#1)
+2. Avance de la pantalla de juego. (US#1)
+3. Movimiento del caballero y el grifo (US#2)
+4. Ataque del Grifo (US#3)
+5. Ataque de los dragones (US#4)
+6. Avance de los dragones (US#4) 
+7. Generar nombre de cada dragón (US#5)
+8. Establecer velocidad de recarga del fuego (US#5)
+9. Asignar edad a cada dragón (US#5)
+10. Asignar resistencia a cada dragón (US#5)
+11. Asignar rango a cada dragón (US#5)
+12. Asignar un padre a cada dragón (US#5)
+13. Implementar servidor (US#6)
+14. Generar las oleadas por medio del servidor (US#6)
+15. Ordenar las oleadas por medio del servidor (US#6)
+16. Cambio en alineación de los dragones (US#7)
+17. Aumentar cantidad de dragones en la oleada por cada nivel (US#8)
+18. Ver características de un dragón (US#9)
+19. Analizar cuando el jugador pierde la partida (US#10)
+20. Log de eventos (US#11)
+21. Control en Hardware (US#12)
+
+------
+
+#### Distribución de historias de usuario por criticalidad y secuencia
+
+------
+
+#### Descomposición en tareas
+
+US#1
+
+- Escoger una imagen que se adapte a la la pantalla de juego y a la temática
+- Hacer un algoritmo para que cuando la imagen llegue a su límite se vuelva a cargar
+- Limitar que el juego solo avance hacia la derecha
+
+US#2
+
+- Al presionar los botones de izquierda y derecha, el grifo debe moverse en la dirección correspondiente.
+- Al presionar los botones de arriba y abajo, el grifo debe moverse en la dirección correspondiente.
+
+US#3
+
+- Al presionar un botón, el dragón debe lanzar una bola de fuego.
+- Mostrar el ataque de forma animada.
+- Detectar cuando la bola de fuego colisiona con el jugador.
+
+US#4
+
+- Mostrar el avance de los dragones hacia la izquierda.
+- Al presionar un botón, el grifo debe lanzar una bola de fuego.
+- Mostrar el ataque de forma animada.
+- Detectar cuando la bola de fuego colisiona con el dragón.
+
+US#5
+
+- Generar aleatoriamente los nombres de los dragones según las oleadas.
+- Asignar una velocidad de recarga de fuego a cada dragón, en un intervalo de 1-100
+- Asignar una edad a cada dragón de 1 - 1000 años, sin que se repitan valores.
+- Asignar la cantidad de disparos que soportan antes de morir (resistencia), de 1 - 3. 
+- Definir un rango para cada dragón. Los rangos pueden ser comandante (solo 1 por oleada), capitanes (tienen grupos de dragones y capitanes bajo su control) e infantería. 
+- Asignar aleatoriamente un padre a cada dragón cuando es creado, menos al primero.
+- Establecer que un dragón no pueda ser el padre de más de dos dragones.
+
+US#6
+
+- Crear un servidor que proveea un REST API que se ejecute en WebSphere Application Server Liberty.
+- Asignar un temporizador para que controle la aparición de las oleadas.
+- Recibir en el API la cantidad de dragones y retornar un XML con la oleada.
+- Recibir en el servidor un XML que indique los dragones sobrevivientes y el tipo de ordenamiento y retornar la oleada ordenada.
+
+US#7
+
+- Al inicio los dragones aparecen en desorden.
+- Ordenar oleada por medio de Selection sort según la edad, aleatoriamente de menor a mayor o viceversa.
+- Ordenar oleada por medio de Insertion sort por la velocidad, aleatoriamente de menor a mayor o viceversa.
+- Ordenar oleada por medio de Quick Sort por la edad, aleatoriamente de menor a mayor o viceversa.
+- Ordenar oleada por medio de un árbol binario por familias. Visualmente se debe ver la alineación de los dragones como un árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.
+- Ordenar oleada por medio de un Árbol AVL por edades.
+- Después de la última alineación, se reinicia la alineación por Selection Sort.
+- Mostrar gráficamente el proceso de ordenamiento y acomodo en pantalla.
+
+US#8
+
+- La oleada inicial es de 100 dragones.
+- Aumentar la cantidad de dragones por oleada en un 20%, conforme el nivel avanza.
+
+US#9
+
+- Crear un espacio en la ventana de juego para mostrar las características del dragón al darle click.
+- Implementar mouseListener() para cada dragón.
+
+US#10
+
+- Detectar cuando un dragón esté detrás del jugador de acuerdo a la posición en pixeles.
+- Contar la cantidad de dragones que esquivan al jugador. Cuando llega a 3, el jugador pierde la partida.
+- Dar la opción de salir o empezar un juego nuevo.
+
+US#11
+
+- Utilizar un logger como Logback para registrar y mostrar todos los eventos en la pantalla de juego.
+- Mostrar en el log de la pantalla de juego, el algoritmo de ordenamiento que se está usando para acomodar los dragones.
+- Incluir un log de eventos en la consola del servidor, para mostrar todos los ordenamientos y actividad de este.
+- Imprimir en la consola la lista o arreglo ordenado según la característica que define el ordenamiento.
+
+US#12
+
+- Construir un control en hardware con el que se pueda controlar el movimiento del caballero.
+
+------
+
+#### Diagrama de clases
+
+------
+
+#### Diagrama de componentes
+
+------
+
+#### Diagramas de secuencia
+
+------
+
+#### Descripción de las estructuras de datos desarrolladas
+
+------
+
+#### Descripción de los algoritmos desarrollados
+
+------
+
+#### Bitácora
