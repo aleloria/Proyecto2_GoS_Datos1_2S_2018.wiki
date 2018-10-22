@@ -129,6 +129,7 @@ US#11
 US#12
 
 - Construir un control en hardware con el que se pueda controlar el movimiento del caballero.
+- El control debe permitirle al caballero disparar a los dragones.
 
 ------
 
