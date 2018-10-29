@@ -197,10 +197,15 @@ Este método es complemento del método ataque, ya que la variable que modificam
 
 **collide()**
 
-Este métedo 
+Este método se encarga de detectar las colisiones entre dragones y bola de fuego, y esto se da mediante una función que tiene los rectángulos que se llama intersects(), básicamente la lógica a grandes rasgos de esta función es que recorre la matriz consultando las posiciones de los dragones y asignándoles a ellos un rectángulo y si en algún momento los rectángulos de los dragones intersecan a el de la bola de fuego, hace el proceso de borrado, o sea pone un cero en la matriz.
+
 **collidePlayer()**
 
+Este método se encarga de detectar las colisiones entre dragones y el grifo o las bolas de fuego y el grifo,  aplicando el mismo y ya que esto se les asigna un rectángulo a cada bola,dragón y grifo, vuelve a repetir el procedimiento de recorrer la matriz consultando las posiciones de los dragones y asignándoles a ellos un rectángulo y si en algún momento los rectángulos de los dragones intersecan la del caballero o las bolas de fuego con las del caballero, hace el proceso de borrado, o sea pone un cero en la matriz.
+
 **collidePointer()**
+
+Este método se encarga de detectar las colisiones, y esto se da mediante una función que tiene los rectángulos que se llama intersects(), básicamente la lógica a grandes rasgos de esta función es que recorre la matriz consultando las posiciones de los dragones y asignándoles a ellos un rectángulo y si en algún momento los rectángulos de los dragones intersecan a el de la bola de fuego, hace el proceso de borrado, o sea pone un cero en la matriz.
 
 **dragonMaker()**
 
