@@ -161,17 +161,28 @@ Esta estructura de datos sigue un procedimiento muy parecido al que se siguió c
 Esta estructura de datos se utlizó para mostrar gráficamente en el JFrame cómo se organiza en un árbol B según la familia, ya quede ser comandante,capitán o infantería, siendo así el comandante, la raíz del árbol, el capitán sería los hijos de la raíz, y por último la infantería, los hijos del capitán.
 
 #### Descripción de los algoritmos desarrollados
+
 **move()**
-****
-****
-****
-****
-****
-****
-****
-****
-****
-****
+
+**scrolling()**
+
+**ataque()**
+
+**movimientoDisparo()**
+
+**collide()**
+
+**collidePlayer()**
+
+**collidePointer()**
+
+**dragonMaker()**
+
+**sorting()**
+
+**sorter()**
+
+**reset()**
 ------
 
 #### Bitácora
