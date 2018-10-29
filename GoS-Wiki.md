@@ -45,10 +45,6 @@
 
 ------
 
-#### Distribución de historias de usuario por criticalidad y secuencia
-
-------
-
 #### Descomposición en tareas
 
 US#1
@@ -135,6 +131,7 @@ US#12
 
 #### Diagrama de clases
 ![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/GoS(class%20diagram).JPG)
+
 **Figura 1. Diagrama de Clases**
 
 ------
@@ -142,6 +139,7 @@ US#12
 #### Diagrama de componentes
 
 ![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/Componentes.PNG)
+
 **Figura 2. Diagrama de Componentes**
 
 ------
