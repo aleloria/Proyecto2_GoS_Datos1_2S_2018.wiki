@@ -205,7 +205,7 @@ Este método se encarga de detectar las colisiones entre dragones y el grifo o l
 
 **collidePointer()**
 
-Este método se encarga de detectar las colisiones, y esto se da mediante una función que tiene los rectángulos que se llama intersects(), básicamente la lógica a grandes rasgos de esta función es que recorre la matriz consultando las posiciones de los dragones y asignándoles a ellos un rectángulo y si en algún momento los rectángulos de los dragones intersecan a el de la bola de fuego, hace el proceso de borrado, o sea pone un cero en la matriz.
+Este método se encarga de detectar las colisiones entre los dragones y el puntero del mouse, usando el mismo procedimiento de recorrer la matriz, pero en este caso se tiene un rectángulo también en el puntero, y eso se da gracias que el JFrame tiene la opción de MouseLister, lo que nos permite también obtener la pos en X y Y de donde se hizo click.
 
 **dragonMaker()**
 
