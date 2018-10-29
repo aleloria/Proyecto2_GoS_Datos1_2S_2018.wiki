@@ -208,14 +208,31 @@ Este es el método encargado de que le juego sea una Side Scroller, que básicam
 
 #### Bitácora
 
-#### Bitácora
+| Actividad                                                    |   Fecha    |
+| :----------------------------------------------------------- | :--------: |
+| Readme GitHub                                                | 04/10/2018 |
+| Historias de usuario y diagrama de clases                    | 04/10/2018 |
+| Features y descomposición en tareas                          | 06/10/2018 |
+| Descomposición en tareas                                     | 09/10/2018 |
+| Tutoría                                                      | 11/10/2018 |
+| Cambios al diagrama de clases                                | 13/10/2018 |
+| Creación de issues y wiki (GitHub)                           | 18/10/2018 |
+| Plan de iteraciones (Project GitHub)                         | 18/10/2018 |
+| SideScrolling del juego                                      | 18/10/2018 |
+| Movimiento del caballero                                     | 18/10/2018 |
+| Cambios al Project                                           | 19/10/2018 |
+| Cambios al Project                                           | 20/10/2018 |
+| Juego integrado (dragones, movimiento, grifo, disparos)      | 20/10/2018 |
+| Características de los dragones                              | 20/10/2018 |
+| Colisiones                                                   | 21/10/2018 |
+| Mejoramiento de colisiones                                   | 22/10/2018 |
+| Control con arduino                                          | 22/10/2018 |
+| Algoritmos de ordenamiento                                   | 25/10/2018 |
+| Versión final del control con arduino                        | 25/10/2018 |
+| Cambios a características de los dragones e implementación de árbol B | 26/10/2018 |
+| Árbol AVL y árbol binario                                    | 27/10/2018 |
+| Ordenamiento de dragones                                     | 28/10/2018 |
+| Cambios a la wiki                                            | 28/10/2018 |
 
-| Actividad                                 |   Fecha    |
-| :---------------------------------------- | :--------: |
-| Historias de usuario y diagrama de clases | 04/10/2018 |
-| Features y descomposición en tareas       | 07/10/2018 |
-| Descomposición en tareas                  | 09/10/2018 |
-| Creación de issues y wiki (GitHub)        | 18/10/2018 |
-| Plan de iteraciones (Project GitHub)      | 18/10/2018 |
 
 
