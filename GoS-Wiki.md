@@ -141,24 +141,27 @@ US#12
 
 #### Diagrama de componentes
 
+![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/Componentes.PNG)
+**Figura 2. Diagrama de Componentes**
+
 ------
 
 #### Diagramas de secuencia
 ![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/DS7.PNG)
 
-**Figura 2. Diagrama de Secuencia US#7**
+**Figura 3. Diagrama de Secuencia US#7**
 
 ![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/DS8.PNG)
 
-**Figura 3. Diagrama de Secuencia US#8**
+**Figura 4. Diagrama de Secuencia US#8**
 
 ![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/DS9.PNG)
 
-**Figura 4. Diagrama de Secuencia US#9**
+**Figura 5. Diagrama de Secuencia US#9**
 
 ![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/DS10.PNG)
 
-**Figura 5. Diagrama de Secuencia US#10**
+**Figura 6. Diagrama de Secuencia US#10**
 
 ------
 
