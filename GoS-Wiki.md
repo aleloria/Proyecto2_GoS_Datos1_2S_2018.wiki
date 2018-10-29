@@ -157,6 +157,9 @@ Utilizamos estas estructuras de datos ya que nos permite busqueda rápida, enton
 **Árbol AVL:**
 
 
+**Árbol B:**
+Esta estructura de datos se utlizó para mostrar gráficamente en el JFrame cómo se organiza en un árbol B según la familia, ya quede ser comandante,capitán o infantería, siendo así el comandante, la raíz del árbol, el capitán sería los hijos de la raíz, y por último la infantería, los hijos del capitán.
+
 #### Descripción de los algoritmos desarrollados
 
 ------
