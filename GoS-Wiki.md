@@ -134,7 +134,7 @@ US#12
 ------
 
 #### Diagrama de clases
-![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/GoS%20Class%20Diagram.JPG)
+![](https://github.com/aleloria/Proyecto2_GoS_Datos1_2S_2018/blob/master/Images(Wiki)/GoS(class%20diagram).JPG)
 **Figura 1. Diagrama de Clases**
 
 ------
