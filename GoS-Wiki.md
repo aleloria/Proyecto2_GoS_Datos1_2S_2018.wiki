@@ -180,13 +180,13 @@ Esta estructura de datos se utlizó para mostrar gráficamente en el JFrame cóm
 #### Descripción de los algoritmos desarrollados
 
 **move()**
-Su funcionamiento radica en los métodos set y get de la posición en x y la posición en y, ya que estos definen la posición de las imágenes, y este método está dentro un ciclo while que se ejecuta cada 10 microsegundos entonces esto ocasiona cada vez que hay un cambio en la posición de la imagen se muestre, en el caso del caballero, cada vez que se presiona una fecha de dirección se asigna un valor a una variable que se le suma o resta a la posción actual y eso será su nueva ubicación
+Su funcionamiento radica en los métodos set y get de la posición en x y la posición en y, ya que estos definen la posición de las imágenes, y este método está dentro un ciclo while que se ejecuta cada 10 microsegundos entonces esto ocasiona cada vez que hay un cambio en la posición de la imagen se muestre, en el caso del caballero, cada vez que se presiona una fecha de dirección o lee desde la consola un mensaje indicando la dirección,se asigna un valor a una variable que se le suma o resta a la posción actual y eso será su nueva ubicación
 
 **scrolling()**
 Este es el método encargado de que le juego sea una Side Scroller, que básicamente utliza la misma lógica para el movimiento que el move(), nada más que este método mueve tres imágenes pegadas,y que cada vez que una haya cruzado por toda la pantalla, o sea que haya avanzado el largo de la imagen aproximadamente desde el cero en pixeles, pasa a estar al lado de la última y así sucesivamente.
 
 **ataque()**
-Este método se encarga del movimiento de la bola de fuego expulsada por el caballero, este se acciona cada vez que se presiona la tecla espacio o 
+Este método se encarga del movimiento de la bola de fuego expulsada por el caballero, este se acciona cada vez que se presiona la tecla espacio o se manda el mensaje de de "SHOOT" desde el Arduino
 
 
 
