@@ -148,6 +148,15 @@ US#12
 #### Descripción de las estructuras de datos desarrolladas
 
 ------
+**Matriz de listas enlazadas:**
+Se utlizó una matriz compuesta de una lista de listas enlazadas, con el fin de agregar a esta matriz los objetos dragones que se van a dibujar en la ventana del juego, una de las razones por las cuales se utlizó la matriz es que esta se encuentra dividida en filas y columnas, lo cual nos permite calcular la posición en pixeles inicial de los dragones mediante una fórmula, teniendo así el layout que van a seguir los dragones antes de empezar a moverse, y mediante un doble for, uno para filas y otro para columnas, puedo ir recorriendo la matriz  
+
+
+
+**ArrayList:**
+
+**Árbol AVL:**
+
 
 #### Descripción de los algoritmos desarrollados
 
