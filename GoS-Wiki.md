@@ -180,15 +180,15 @@ Esta estructura de datos se utlizó para mostrar gráficamente en el JFrame cóm
 
 #### Descripción de los algoritmos desarrollados
 
-**move()**
+**move():**
 
 Su funcionamiento radica en los métodos set y get de la posición en x y la posición en y, ya que estos definen la posición de las imágenes, y este método está dentro un ciclo while que se ejecuta cada 10 microsegundos entonces esto ocasiona cada vez que hay un cambio en la posición de la imagen se muestre, en el caso del caballero, cada vez que se presiona una fecha de dirección o lee desde la consola un mensaje indicando la dirección,se asigna un valor a una variable que se le suma o resta a la posción actual y eso será su nueva ubicación
 
-**scrolling()**
+**scrolling():**
 
 Este es el método encargado de que le juego sea una Side Scroller, que básicamente utliza la misma lógica para el movimiento que el move(), nada más que este método mueve tres imágenes pegadas,y que cada vez que una haya cruzado por toda la pantalla, o sea que haya avanzado el largo de la imagen aproximadamente desde el cero en pixeles, pasa a estar al lado de la última y así sucesivamente.
 
-**ataque()**
+**ataque():**
 
 Este método se encarga del movimiento de la bola de fuego expulsada por el caballero, este se acciona cada vez que se presiona la tecla espacio o se manda el mensaje de de "SHOOT" desde el Arduino, se inicia una variable que dice que tome la posición de jugador sume cierta cantidad en X y en Y y que inmediatamente se resetea la variable.
 
@@ -196,19 +196,19 @@ Este método se encarga del movimiento de la bola de fuego expulsada por el caba
 
 Este método es complemento del método ataque, ya que la variable que modificamos en el método anterior, nada más que este en la condición del if dice que si la bola de fuego está entre 0 y 850 y no ha colisionado que eso eso otro método entonces súmele a la posición en x de la bola de fuego 12 hasta que se no se cumpla las condiciones, además se asigna la posición en x y en y de cada bola a un rectángulo que nos va a servir para detectar colisiones.
 
-**collide()**
+**collide():**
 
 Este método se encarga de detectar las colisiones entre dragones y bola de fuego, y esto se da mediante una función que tiene los rectángulos que se llama intersects(), básicamente la lógica a grandes rasgos de esta función es que recorre la matriz consultando las posiciones de los dragones y asignándoles a ellos un rectángulo y si en algún momento los rectángulos de los dragones intersecan a el de la bola de fuego, hace el proceso de borrado, o sea pone un cero en la matriz.
 
-**collidePlayer()**
+**collidePlayer():**
 
 Este método se encarga de detectar las colisiones entre dragones y el grifo o las bolas de fuego y el grifo,  aplicando el mismo y ya que esto se les asigna un rectángulo a cada bola,dragón y grifo, vuelve a repetir el procedimiento de recorrer la matriz consultando las posiciones de los dragones y asignándoles a ellos un rectángulo y si en algún momento los rectángulos de los dragones intersecan la del caballero o las bolas de fuego con las del caballero, hace el proceso de borrado, o sea pone un cero en la matriz.
 
-**collidePointer()**
+**collidePointer():**
 
 Este método se encarga de detectar las colisiones entre los dragones y el puntero del mouse, usando el mismo procedimiento de recorrer la matriz, pero en este caso se tiene un rectángulo también en el puntero, y eso se da gracias que el JFrame tiene la opción de MouseLister, lo que nos permite también obtener la pos en X y Y de donde se hizo click.
 
-**dragonMaker()**
+**dragonMaker():**
 
 Este es el método encargado de todo lo que tiene que ver con las características de los objetos dragones ya que como dice el nombre, se instancian los objetos Dragones y sus características, así como definir que tipo de alineación tomarán los dragones, también se lee la matriz para asignar en la matriz objetos instanciados de Dragones según el layout.
 
