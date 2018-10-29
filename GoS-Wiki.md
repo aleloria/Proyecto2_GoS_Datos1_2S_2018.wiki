@@ -213,14 +213,17 @@ Este método se encarga de detectar las colisiones entre los dragones y el punte
 Este es el método encargado de todo lo que tiene que ver con las características de los objetos dragones ya que como dice el nombre, se instancian los objetos Dragones y sus características, así como definir que tipo de alineación tomarán los dragones, también se lee la matriz para asignar en la matriz objetos instanciados de Dragones según el layout.
 
 
-**sorting()**
+**sorting():**
+
 Este método es el que se encarga de ordenar los dragones, para esto también se utilizó la matriz para poder leer las edades, agregarlos en un arrayList y los objetos dragones, así como agregarlos en la matriz. Después se llama al método de ordenamiento con una lista de edades y por último se llama al método sorter.
 
-**sorter()**
+**sorter():**
+
 Este método es el que se encarga de que con la lista de dragones desordenados por edad, se pueda obtener una lista ordenada y después poder dibujar los dragones en orden, entonces primero se recorre la lista de edades de dragones desordenados y se compara con el elemento primero de lista ordenada cuando se encuentra ese dato hace swaps de posiciones, ubicando la primera edad ordenada, pero es importante saber que la lista desordenada está compuesta de objetos dragon entonces al hacer swap se está ubicando el objeto donde debería ir y después elimina de la lista de valores ordenados para ahora ubicar la otra edad. Cuando ya se ordenó por completo esa lista, se agrega a la matriz para ser graficados, mediante una serie de movimientos
 
 
-**reset()**
+**reset():**
+
 Este último es el encargado de recargar el juego cada vez que el jugador pierde sus tres vidas, resetenado así todo la lista de edades y volviendo a llamar a dragonMaker().
 
 
