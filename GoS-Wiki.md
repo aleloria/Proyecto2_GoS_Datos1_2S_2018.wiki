@@ -186,9 +186,7 @@ Su funcionamiento radica en los métodos set y get de la posición en x y la pos
 Este es el método encargado de que le juego sea una Side Scroller, que básicamente utliza la misma lógica para el movimiento que el move(), nada más que este método mueve tres imágenes pegadas,y que cada vez que una haya cruzado por toda la pantalla, o sea que haya avanzado el largo de la imagen aproximadamente desde el cero en pixeles, pasa a estar al lado de la última y así sucesivamente.
 
 **ataque()**
-Este método se encarga del movimiento de la bola de fuego expulsada por el caballero, este se acciona cada vez que se presiona la tecla espacio o se manda el mensaje de de "SHOOT" desde el Arduino, se inicia una variable que dice que tome la posición deñ jugador sume cierta cantidad en X y en Y
-
-
+Este método se encarga del movimiento de la bola de fuego expulsada por el caballero, este se acciona cada vez que se presiona la tecla espacio o se manda el mensaje de de "SHOOT" desde el Arduino, se inicia una variable que dice que tome la posición de jugador sume cierta cantidad en X y en Y y que inmediatamente se resetea la variable.
 
 **movimientoDisparo()**
 
