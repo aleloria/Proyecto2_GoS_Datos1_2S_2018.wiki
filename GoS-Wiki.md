@@ -189,6 +189,7 @@ Este es el método encargado de que le juego sea una Side Scroller, que básicam
 Este método se encarga del movimiento de la bola de fuego expulsada por el caballero, este se acciona cada vez que se presiona la tecla espacio o se manda el mensaje de de "SHOOT" desde el Arduino, se inicia una variable que dice que tome la posición de jugador sume cierta cantidad en X y en Y y que inmediatamente se resetea la variable.
 
 **movimientoDisparo()**
+Este método es complemento del método ataque, ya que la variable que modificamos en el método anterior, nada más que este en la condición del if dice que si la bola de fuego está entre 0 y 850 y no ha colisionado que eso eso otro método entonces súmele a la posición en x de la bola de fuego 12 hasta que se no se cumpla las condiciones, además se asigna a x y y una variable
 
 **collide()**
 
