@@ -149,7 +149,7 @@ US#12
 
 ------
 **Matriz de listas enlazadas:**
-Se utlizó una matriz compuesta de una lista de listas enlazadas, con el fin de agregar a esta matriz los objetos dragones que se van a dibujar en la ventana del juego, una de las razones por las cuales se utlizó la matriz es que esta se encuentra dividida en filas y columnas, lo cual nos permite calcular la posición en pixeles inicial de los dragones mediante una fórmula, teniendo así el layout que van a seguir los dragones antes de empezar a moverse, y mediante un doble for, uno para filas y otro para columnas, puedo ir recorriendo la matriz  
+Se utlizó una matriz compuesta de una lista de listas enlazadas, con el fin de agregar a esta matriz los objetos dragones que se van a dibujar en la ventana del juego, una de las razones por las cuales se utlizó la matriz es que esta se encuentra dividida en filas y columnas, lo cual nos permite calcular la posición en pixeles inicial de los dragones mediante una fórmula, teniendo así el layout que van a seguir los dragones antes de empezar a moverse, y mediante un doble for, uno para filas y otro para columnas, puedo ir recorriendo la matriz y si encuentro un objeto de la clase dragon puedo obtengo su posición en X y en Y, para poder dibujarla en el JFrame. De igual como la acción de dibujar dragones está ligada a encontrar en la matriz un objeto dragón, cuando se de una colisión, se pone en el espacio que ocupaba el dragon en 0 y de esta forma cuando se recorra no encontrará un objeto Dragon y no lo dibujará.  
 
 
 
