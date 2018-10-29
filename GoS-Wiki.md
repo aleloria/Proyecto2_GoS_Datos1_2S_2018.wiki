@@ -209,6 +209,9 @@ Este método se encarga de detectar las colisiones entre los dragones y el punte
 
 **dragonMaker()**
 
+Este es el método encargado de todo lo que tiene que ver con las características de los objetos dragones ya que como dice el nombre, se instancian los objetos Dragones y sus características, así como definir que tipo de alineación tomarán los dragones, también se lee la matriz para asignar en la matriz objetos instanciados de Dragones según el layout.
+
+
 **sorting()**
 
 **sorter()**
