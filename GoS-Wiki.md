@@ -207,3 +207,15 @@ Este es el método encargado de que le juego sea una Side Scroller, que básicam
 ------
 
 #### Bitácora
+
+#### Bitácora
+
+| Actividad                                 |   Fecha    |
+| :---------------------------------------- | :--------: |
+| Historias de usuario y diagrama de clases | 04/10/2018 |
+| Features y descomposición en tareas       | 07/10/2018 |
+| Descomposición en tareas                  | 09/10/2018 |
+| Creación de issues y wiki (GitHub)        | 18/10/2018 |
+| Plan de iteraciones (Project GitHub)      | 18/10/2018 |
+
+
