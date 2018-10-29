@@ -183,6 +183,7 @@ Esta estructura de datos se utlizó para mostrar gráficamente en el JFrame cóm
 **sorter()**
 
 **reset()**
+
 ------
 
 #### Bitácora
